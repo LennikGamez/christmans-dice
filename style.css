@@ -1,0 +1,23 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1f2933;
+  background: #f3f6f8;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  width: min(680px, calc(100% - 32px));
+  margin: 40px auto;
+  padding: 24px;
+  background: white;
+  border: 1px solid #d8dee3;
+}
+
+button {
+  padding: 10px 14px;
+  font: inherit;
+  cursor: pointer;
+}
